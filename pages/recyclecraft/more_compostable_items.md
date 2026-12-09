@@ -4,20 +4,20 @@ keywords: minecraft, datapack
 tags: [datapack, recyclecraft, standalone, QoL]
 sidebar: home_sidebar
 toc: true
-last_updated: 11/Oct/2026
+last_updated: 09/Dec/2026
 permalink: more_compostable_items.html
 published: true
 github: https://github.com/daenvil/more_compostable_items/
 modrinth: https://modrinth.com/datapack/more-compostable-items
 first_release: ["18","Jan","2022"]
-last_release: ["11","Oct","2026"]
+last_release: ["09","Dec","2026"]
 logo: recyclecraft/more_compostable_items/pack.png
 intro: "This datapack aims to add composting mechanics to all vanilla items which <i>should</i> be compostable."
 abstract: "Adds composting mechanics to all vanilla items which should be compostable."
 priority: 1
 index: 6
-downloads: 13900 # 7000 on pmc before redirecting to modrinth
-downloads_str: "&gt;13k"
+downloads: 15300 # 7000 on pmc before redirecting to modrinth
+downloads_str: "&gt;15k"
 thumbnail: recyclecraft/more_compostable_items/thumbnail.png
 gallery: [images/recyclecraft/more_compostable_items/thumbnail.png]
 ---
@@ -37,9 +37,9 @@ Choose the option compatible with your Minecraft version:
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
             <br/>
-            {% include dp_download.html version="v2.0" modrinth-url="https://cdn.modrinth.com/data/fli89JFe/versions/yAmy1tRb/more_compostable_items_v2.0.zip?mr_download_reason=standalone" github-url="https://github.com/daenvil/more_compostable_items/releases/download/v2.0/more_compostable_items_v2.0.zip" %}
+            {% include dp_download.html version="v2.0.1" modrinth-url="https://cdn.modrinth.com/data/fli89JFe/versions/qn3mWjwP/more_compostable_items_v2.0.1.zip?mr_download_reason=standalone" github-url="https://github.com/daenvil/more_compostable_items/releases/download/v2.0.1/more_compostable_items_v2.0.1.zip" %}
         </p>
     </div>
     <div role="tabpanel" class="tab-pane" id="1-21-9">
