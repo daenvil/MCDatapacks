@@ -19,7 +19,7 @@ topnav_dropdowns:
           url: /contact.html
         - title: GitHub profile
           external_url: https://github.com/daenvil
-        - title: PlanetMinecraft profile
-          external_url: https://www.planetminecraft.com/member/daenvil/
+        - title: Modrinth profile
+          external_url: https://modrinth.com/user/daenvil
 
 # Copyright 2021 Google LLC
