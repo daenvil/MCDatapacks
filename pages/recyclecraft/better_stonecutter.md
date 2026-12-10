@@ -4,19 +4,19 @@ keywords: minecraft, datapack
 tags: [datapack, recyclecraft, standalone, QoL, crafting]
 sidebar: home_sidebar
 toc: true
-last_updated: 16/Sep/2026
+last_updated: 10/Dec/2026
 permalink: better_stonecutter.html
 published: true
 modrinth: https://modrinth.com/datapack/better-stonecutter
 first_release: ["05","Jan","2022"]
-last_release: ["16","Sep","2026"]
+last_release: ["10","Dec","2026"]
 logo: recyclecraft/better_stonecutter/pack.png
 intro: "A datapack that adds more recipes to the stonecutter, allowing you to change more easily between block variants and waste less resources."
 abstract: "Adds more recipes to the stonecutter, allowing you to change more easily between block variants and waste less resources."
 priority: 3
 index: 4
-downloads: 12900 # 7100 on pmc before redirecting to modrinth
-downloads_str: "&gt;12k"
+downloads: 15400 # 7100 on pmc before redirecting to modrinth
+downloads_str: "&gt;15k"
 thumbnail: recyclecraft/better_stonecutter/thumbnail.png
 gallery: [images/recyclecraft/better_stonecutter/thumbnail.png,https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/526/15262629-screenshot-at_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/526/15262638-screenshot-at_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/526/15262628-screenshot-at_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2023/526/16630269_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/526/15262630-screenshot-at_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/526/15262552-screenshot-at_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/526/15262637-screenshot-at_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/526/15262633-screenshot-at_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2022/526/15262632-screenshot-at_l.webp]
 ---
@@ -26,16 +26,27 @@ gallery: [images/recyclecraft/better_stonecutter/thumbnail.png,https://static.pl
 Choose the option compatible with your Minecraft version:
 
 <ul id="profileTabs" class="nav nav-tabs">
-    <li class="active"><a href="#26-3" data-toggle="tab">26.3+</a></li>
+    <li class="active"><a href="#26-4" data-toggle="tab">26.4+</a></li>
+    <li><a href="#26-3" data-toggle="tab">26.3</a></li>
     <li><a href="#26-1" data-toggle="tab">26.1–26.2</a></li>
     <li><a href="#1-21-9" data-toggle="tab">1.21.9–1.21.11</a></li>
-    <li><a href="#1-21-5" data-toggle="tab">1.21.5–1.21.8</a></li>
-    <li><a href="#legacy" data-toggle="tab">1.16–1.21.4</a></li>
+    <li><a href="#legacy" data-toggle="tab">1.16–1.21.8</a></li>
 </ul>
 
 <div class="tab-content">
-    <div role="tabpanel" class="tab-pane active" id="26-3">
-        {% include dp_badges.html supports="26.3+" tested="26.3" %}
+    <div role="tabpanel" class="tab-pane active" id="26-4">
+        {% include dp_badges.html supports="26.4+" tested="26.4" %}
+        <p><b>Vanilla-balanced version:</b></p>
+        <p>
+            {% include dp_download.html version="v2.5-balanced" modrinth-url="https://cdn.modrinth.com/data/F633jSZ5/versions/BqoALYJt/better_stonecutter_v2.5-balanced.zip?mr_download_reason=standalone" dropbox-url="https://www.dropbox.com/scl/fi/c0nx2ikd7hlkfnjjbrsrh/better_stonecutter_v2.5-balanced.zip?rlkey=kskmmlj7enq1eqj2zffwon6xz&st=34h0vg3e&dl=1" %}
+        </p>
+        <p><b>OP version:</b></p>
+        <p>
+            {% include dp_download.html version="v2.5-op" dropbox-url="https://www.dropbox.com/scl/fi/r0xjj1puxxcbkkbajf3kn/better_stonecutter_v2.5-op.zip?rlkey=exy71x2r6im6bjumikzkzu4jm&st=n19jp6v7&dl=1" %}
+        </p>
+    </div>
+    <div role="tabpanel" class="tab-pane" id="26-3">
+        {% include dp_badges.html supports="26.3" tested="26.3" %}
         <p><b>Vanilla-balanced version:</b></p>
         <p>
             {% include dp_download.html version="v2.4-balanced" modrinth-url="https://cdn.modrinth.com/data/F633jSZ5/versions/f183h7HY/better_stonecutter_v2.4-balanced.zip?mr_download_reason=standalone" dropbox-url="https://www.dropbox.com/scl/fi/ex230njq036ybxgjenn1h/better_stonecutter_v2.4-balanced.zip?rlkey=7agplt5nlpolv0wc2x1apfz2n&st=cwtymw1o&dl=1" %}
@@ -67,17 +78,6 @@ Choose the option compatible with your Minecraft version:
             {% include dp_download.html version="v2.2-op" dropbox-url="https://www.dropbox.com/scl/fi/6xylnk2xh6qvvrdc3hemm/better_stonecutter_v2.2-op.zip?rlkey=zfkdxeuc2n0s6k6760daup08i&st=o2o6r6c1&dl=1" discontinued=true %}
         </p>
     </div>
-    <div role="tabpanel" class="tab-pane" id="1-21-5">
-        {% include dp_badges.html supports="1.21.5–1.21.8" tested="1.21.5, 1.21.7" %}
-        <p><b>Vanilla-balanced version:</b></p>
-        <p>
-            {% include dp_download.html version="v2.1.1-balanced" dropbox-url="https://www.dropbox.com/scl/fi/647i27072sgnnbvcqezsn/better_stonecutter_v2.1.1-balanced.zip?rlkey=fmi9q6ookjt809g4bnssonorl&st=8zyr3x68&dl=1" discontinued=true %}
-        </p>
-        <p><b>OP version:</b></p>
-        <p>
-            {% include dp_download.html version="v2.1.1-op" dropbox-url="https://www.dropbox.com/scl/fi/iz44uddktdk3ubtdvkhir/better_stonecutter_v2.1.1-op.zip?rlkey=k55xktn8w8ayq4pzrs5uk03rq&st=iwy47uyx&dl=1" discontinued=true %}
-        </p>
-    </div>
     <div role="tabpanel" class="tab-pane" id="legacy">
         For older Minecraft versions (no longer maintained, recipes may be different than described in this page):
         <table><thead>
@@ -88,6 +88,12 @@ Choose the option compatible with your Minecraft version:
                 <th>Download links</th>
             </tr></thead>
             <tbody>
+            <tr>
+                <td>1.21.5–1.21.8</td>
+                <td>2.1.1</td>
+                <td>1.21.5, 1.21.7</td>
+                <td>Dropbox: <a href='https://www.dropbox.com/scl/fi/iz44uddktdk3ubtdvkhir/better_stonecutter_v2.1.1-op.zip?rlkey=k55xktn8w8ayq4pzrs5uk03rq&st=iwy47uyx&dl=1'>"OP" version</a> | <a href='https://www.dropbox.com/scl/fi/647i27072sgnnbvcqezsn/better_stonecutter_v2.1.1-balanced.zip?rlkey=fmi9q6ookjt809g4bnssonorl&st=8zyr3x68&dl=1'>"balanced" version</a></td>
+            </tr>
             <tr>
                 <td>1.21.4</td>
                 <td>2.1</td>
