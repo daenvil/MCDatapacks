@@ -152,17 +152,20 @@ Products of stonecutting are given recipes so they can be cut again into smaller
 - Some items can now be obtained through stonecutting:
     - Stone/blackstone &#x21D2; pressure plates, buttons
     - Nether Bricks &#x21D2; Nether Brick fence, Nether brick
-    - Quartz &#x21D2; Nether quartz\*
-    - Sandstone &#x21D2; sand\*
     - Copper &#x21D2; copper ingots, copper grates, copper doors, etc.
-    - Iron &#x21D2; doors, pressure plates, iron bars, iron ingots, chains\*
-    - Gold &#x21D2; pressure plates, gold ingots
-    - Prismarine &#x21D2; prismarine shards\*
-    - Amethyst blocks or clusters &#x21D2; amethyst shards\*
     - Mud bricks &#x21D2; Packed mud
-    - Wool &#x21D2; wool stairs\*, slabs\*, carpets\*, string\*
+    - Gold &#x21D2; pressure plates, gold ingots
+    - Iron &#x21D2; doors, pressure plates, iron bars, iron ingots, *chains*
+    - *Quartz &#x21D2; Nether quartz*
+    - *Sandstone &#x21D2; sand*
+    - *Prismarine &#x21D2; prismarine shards*
+    - *Amethyst blocks or clusters &#x21D2; amethyst shards*
+    - *Wool &#x21D2; wool stairs, slabs, carpets, string*
+    - *Packed snow &#x21D2; packed snow stairs, slabs, walls, snow blocks, snow balls*
+    - *Blue ice &#x21D2; Packed ice*
+    - *Packed ice &#x21D2; ice, ice balls*
 
-\* *These recipes marked with "\*" are only available on the "OP" version of the datapack.*
+\* *The recipes written in italics are only available on the "OP" version of the datapack.*
 
 {% include comments/important.html content='If you don\'t like some of the recipes, it\'s possible to remove them by simply going into the datapack\'s <code>data/dnv.better_stonecutter/recipes/</code> folder and removing the recipes that you don\'t want (they are organized in subfolders, so it is easy to identify them and bulk-remove them).' %}
 
@@ -187,6 +190,7 @@ Products of stonecutting are given recipes so they can be cut again into smaller
   - Copper doors/trapdoors
   - Chains
   - String and wool stairs/slabs
+  - Snow/ice balls and packed snow bricks/stairs/slabs
 
 - Things that are more expensive:
   - Lightning rods
