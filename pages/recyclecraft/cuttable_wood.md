@@ -4,7 +4,7 @@ keywords: minecraft, datapack
 tags: [datapack, recyclecraft, standalone, QoL, crafting]
 sidebar: home_sidebar
 toc: true
-last_updated: 16/Sep/2026
+last_updated: 11/Dec/2026
 permalink: cuttable_wood.html
 published: true
 modrinth: https://modrinth.com/datapack/cuttable-wood
@@ -16,8 +16,8 @@ intro: "A datapack that adds new recipes for the stonecutter, to make the crafti
 abstract: "Makes wood blocks cuttable in the stonecutter, to make the crafting of wooden items more comfortable and sensible."
 priority: 2
 index: 1
-downloads: 29200 # 17300 on pmc before redirecting to modrinth
-downloads_str: "&gt;29k"
+downloads: 39200 # 17300 on pmc before redirecting to modrinth
+downloads_str: "&gt;39k"
 gallery: [images/recyclecraft/cuttable_wood/thumbnail.png,https://static.planetminecraft.com/files/image/minecraft/data-pack/2023/836/16842581_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2023/836/16842582_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2023/836/16842585_l.webp,https://static.planetminecraft.com/files/image/minecraft/data-pack/2021/836/15140459-screenshot-at_l.webp]
 ---
 
@@ -34,7 +34,7 @@ Choose the option compatible with your Minecraft version:
 
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
-        {% include dp_badges.html supports="26.3+" tested="26.3" %}
+        {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
         <p><b>Vanilla-balanced version:</b></p>
         <p>
             {% include dp_download.html version="v3.5-balanced" modrinth-url="https://cdn.modrinth.com/data/8R3aHRI9/versions/9UdTCN06/cuttable_wood_v3.5-balanced.zip?mr_download_reason=standalone" dropbox-url="https://www.dropbox.com/scl/fi/cqj3q5ymsnd0mmqeezy1z/cuttable_wood_v3.5-balanced.zip?rlkey=w4joyxqxpx5c3bmamo9o6c7s4&st=tdc6tfrq&dl=1" %}
