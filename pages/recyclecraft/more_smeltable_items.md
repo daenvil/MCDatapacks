@@ -4,7 +4,7 @@ keywords: minecraft, datapack
 tags: [datapack, recyclecraft, standalone, QoL, simple]
 sidebar: home_sidebar
 toc: true
-last_updated: 17/Sep/2026
+last_updated: 11/Dec/2026
 permalink: more_smeltable_items.html
 published: true
 modrinth: https://modrinth.com/datapack/more-smeltable-items
@@ -36,7 +36,7 @@ Choose the option compatible with your Minecraft version:
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
             <br/>
             {% include dp_download.html version="v3.4.1" modrinth-url="https://cdn.modrinth.com/data/RxQ58h5H/versions/Tvd7yIOg/more_smeltable_items_v3.4.1.zip?mr_download_reason=standalone" dropbox-url="https://www.dropbox.com/scl/fi/nmpef0t1d039l212xbkg1/more_smeltable_items_v3.4.1.zip?rlkey=dk6otps1d6r1qjtgxq1r96e5i&st=ldr0kreh&dl=1" %}
         </p>

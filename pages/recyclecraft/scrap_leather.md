@@ -4,7 +4,7 @@ keywords: minecraft, datapack
 tags: [datapack, recyclecraft, standalone, crafting, simple]
 sidebar: home_sidebar
 toc: true
-last_updated: 21/Sep/2026
+last_updated: 11/Dec/2026
 permalink: scrap_leather.html
 published: true
 modrinth: https://modrinth.com/datapack/scrap-leather
@@ -35,7 +35,7 @@ Choose the option compatible with your Minecraft version:
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
             <br/>
             {% include dp_download.html version="v2.2.2" modrinth-url="https://cdn.modrinth.com/data/4mMF7O2U/versions/d7e4KlKy/scrap_leather_v2.2.2.zip?mr_download_reason=standalone" dropbox-url="https://www.dropbox.com/scl/fi/e1izutc2jvga5qg160iks/scrap_leather_v2.2.2.zip?rlkey=7vieu1of77y5sx7cqpilhkqyo&st=jadl1htr&dl=1" %}
         </p>

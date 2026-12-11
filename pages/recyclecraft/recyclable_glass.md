@@ -4,7 +4,7 @@ keywords: minecraft, datapack
 tags: [datapack, recyclecraft, standalone, crafting, simple]
 sidebar: home_sidebar
 toc: true
-last_updated: 17/Sep/2026
+last_updated: 11/Dec/2026
 permalink: recyclable_glass.html
 published: true
 modrinth: https://modrinth.com/datapack/recyclable-glass
@@ -35,7 +35,7 @@ Choose the option compatible with your Minecraft version:
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
             <br/>
             {% include dp_download.html version="v1.1.5" modrinth-url="https://cdn.modrinth.com/data/KhMoOidE/versions/1BzQv3KX/recyclable_glass_v1.1.5.zip?mr_download_reason=standalone" dropbox-url="https://www.dropbox.com/scl/fi/yn4hi4vzjdhahrzq7wv5j/recyclable_glass_v1.1.5.zip?rlkey=2dvyx0erxxb26z6dawvh3hu8a&st=a1qn57h3&dl=1" %}
         </p>

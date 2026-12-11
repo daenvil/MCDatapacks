@@ -4,7 +4,7 @@ keywords: minecraft, datapack, hoe, farming, enchantments
 tags: [datapack, standalone, simple, QoL]
 sidebar: home_sidebar
 toc: true
-last_updated: 23/Sep/2026
+last_updated: 11/Dec/2026
 permalink: better_hoe.html
 published: true
 modrinth: https://modrinth.com/datapack/better-hoe-enchantments
@@ -33,7 +33,7 @@ Choose the option compatible with your Minecraft version:
 <div class="tab-content">
 	<div role="tabpanel" class="tab-pane active" id="26-3">
 		<p>
-			{% include dp_badges.html supports="26.3+" tested="26.3" %}
+			{% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
 			<br/>
 			{% include dp_download.html version="v1.0.2" modrinth-url="https://cdn.modrinth.com/data/SrVZNyu0/versions/z5FXqFMp/better_hoe_enchantments_v1.0.2.zip?mr_download_reason=standalone" dropbox-url="https://www.dropbox.com/scl/fi/i0e3obli3g7olvgs9ju3j/better_hoe_enchantments_v1.0.2.zip?rlkey=502plj74irewalq29isjo13bv&st=7spj2t4c&dl=1" %}
 		</p>

@@ -4,7 +4,7 @@ keywords: minecraft, datapack, loot, trial, chambers
 tags: [datapack, standalone, QoL, simple]
 sidebar: home_sidebar
 toc: true
-last_updated: 30/Sep/2026
+last_updated: 11/Dec/2026
 permalink: better_trial_loot.html
 published: true
 modrinth: https://modrinth.com/datapack/better-trial-loot
@@ -32,7 +32,7 @@ gallery: [images/better_trial_loot/thumbnail.png]
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
             <br/>
             {% include dp_download.html version="v1.0.3" dropbox-url="https://www.dropbox.com/scl/fi/8a6zhznqcmb5s2impr7t9/better_trial_loot_v1.0.3.zip?rlkey=53v4xs5hfh0tdwiyp95ovuort&st=c600ec2o&dl=1" %}
         </p>
