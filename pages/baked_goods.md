@@ -4,7 +4,7 @@ keywords: minecraft, datapack, baking, cooking, food
 tags: [datapack, resourcepacks, standalone, crafting, food]
 sidebar: home_sidebar
 toc: true
-last_updated: 21/Sep/2026
+last_updated: 11/Dec/2026
 permalink: baked_goods.html
 published: true
 modrinth: https://modrinth.com/datapack/daenvils-baked-goods
@@ -16,8 +16,8 @@ intro: A datapack which adds new pies, cakes, cookies, and other baked goods to 
 abstract: "Adds 25 new baked goods to Minecraft, including apple pies, chocolate cakes, berry cookies, and many more."
 priority: 0
 index: 13
-downloads: 3580 # 3.3k on PMC before redirecting to modrinth
-downloads_str: "&gt;3.5k"
+downloads: 4700 # 3.3k on PMC before redirecting to modrinth
+downloads_str: "&gt;4.7k"
 gallery: [images/baked_goods/thumbnail.png,images/baked_goods/screenshots/carrot_cakes.png,images/baked_goods/screenshots/recipe_book.png,images/baked_goods/screenshots/golden_carrot_cakes.png,images/baked_goods/screenshots/chocolate_cakes.png]
 ---
 
@@ -34,7 +34,7 @@ gallery: [images/baked_goods/thumbnail.png,images/baked_goods/screenshots/carrot
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
             <br/>
             {% include dp_download.html version="v2.4" modrinth-url="https://cdn.modrinth.com/data/AWdklI5X/versions/dxyGu3KV/daenvils_baked_goods_v2.4.zip?mr_download_reason=standalone" dropbox-url="https://www.dropbox.com/scl/fi/7war37khixfjngz79rrdp/daenvils_baked_goods_v2.4.zip?rlkey=aqhlic3pyw8qgzp4d9xmgkwut&st=nl4layju&dl=1" rp-version="v2.4" rp-modrinth-url="https://cdn.modrinth.com/data/AWdklI5X/versions/dxyGu3KV/daenvils_baked_goods-RP_v2.4.zip?mr_download_reason=standalone" rp-dropbox-url="https://www.dropbox.com/scl/fi/g3giqo3pw8ckpmjedaqkx/daenvils_baked_goods-RP_v2.4.zip?rlkey=wfgabfk9bu0rw5a682vcamag6&st=n8fr3zea&dl=1" %}
         </p>
