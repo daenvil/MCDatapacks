@@ -4,7 +4,7 @@ keywords: minecraft, datapack, baking, cooking, food, vegan, veganism, plant-bas
 tags: [datapack, vegancraft, standalone, crafting, food]
 sidebar: home_sidebar
 toc: true
-last_updated: 07/Oct/2026
+last_updated: 16/Dec/2026
 permalink: plant-based_foods.html
 published: true
 github: https://github.com/daenvil/vegancraft
@@ -32,7 +32,7 @@ Choose the option compatible with your Minecraft version:
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
             <br/>
             {% include dp_download.html version="v2.2" github-url="https://github.com/daenvil/vegancraft/releases/download/v1.8/plant-based_foods_v2.2.zip" rp-version="v2.2" rp-github-url="https://github.com/daenvil/vegancraft/releases/download/v1.8/vegancraft-RP_v1.8.zip" %}
         </p>

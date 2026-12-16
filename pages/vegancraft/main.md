@@ -4,19 +4,19 @@ keywords: minecraft, datapack, baking, cooking, food, vegan, veganism, plant-bas
 tags: [datapack, vegancraft, collection, crafting, food, info]
 sidebar: home_sidebar
 toc: true
-last_updated: 07/Oct/2026
+last_updated: 16/Dec/2026
 permalink: vegancraft.html
 published: true
 github: https://github.com/daenvil/vegancraft
 modrinth: https://modrinth.com/datapack/vegancraft
 first_release: ["17","Jun","2022"]
-last_release: ["07","Oct","2026"]
+last_release: ["16","Dec","2026"]
 logo: vegancraft/pack.png
 intro: "Vegancraft is a semi-modular datapack which makes a vegan gamestyle possible in a vanilla-like way without missing any game features. Tired of killing cows to make books and item frames? Tired of using sheep to make beds? This datapack is for you.<br/><br/>You can either download the full thing as a single datapack or <a href=#features>download some single features as individual datapacks</a>."
 abstract: "A merged version of every Vegancraft datapack, plus some additional features. Makes a vegan gamestyle possible in a vanilla-like way without missing any game features."
 index: 16
-downloads: 8856
-downloads_str: "&gt;8.8k"
+downloads: 11900
+downloads_str: "&gt;11k"
 ---
 
 ## Full datapack download
@@ -24,7 +24,8 @@ downloads_str: "&gt;8.8k"
 Choose the option compatible with your Minecraft version:
 
 <ul id="profileTabs" class="nav nav-tabs">
-    <li class="active"><a href="#26-3" data-toggle="tab">26.3+</a></li>
+    <li class="active"><a href="#26-4" data-toggle="tab">26.4+</a></li>
+    <li><a href="#26-3" data-toggle="tab">26.3</a></li>
     <li><a href="#26-2" data-toggle="tab">26.2</a></li>
     <li><a href="#26-1" data-toggle="tab">26.1.x</a></li>
     <li><a href="#1-21-9" data-toggle="tab">1.21.9–1.21.11</a></li>
@@ -32,9 +33,16 @@ Choose the option compatible with your Minecraft version:
 </ul>
 
 <div class="tab-content">
-    <div role="tabpanel" class="tab-pane active" id="26-3">
+    <div role="tabpanel" class="tab-pane active" id="26-4">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.4+" tested="26.4" %}
+            <br/>
+            {% include dp_download.html version="v1.9" modrinth-url="https://cdn.modrinth.com/data/uX3ahm1F/versions/Sz4fzksO/vegancraft-DP_v1.9.zip?mr_download_reason=standalone" rp-modrinth-url="https://cdn.modrinth.com/data/uX3ahm1F/versions/Sz4fzksO/vegancraft-RP_v1.9.zip?mr_download_reason=dependency" github-url="https://github.com/daenvil/vegancraft/releases/download/v1.9/vegancraft-DP_v1.9.zip" rp-version="v1.9" rp-github-url="https://github.com/daenvil/vegancraft/releases/download/v1.9/vegancraft-RP_v1.9.zip" %}
+        </p>
+    </div>
+    <div role="tabpanel" class="tab-pane" id="26-3">
+        <p>
+            {% include dp_badges.html supports="26.3" tested="26.3" %}
             <br/>
             {% include dp_download.html version="v1.8" github-url="https://github.com/daenvil/vegancraft/releases/download/v1.8/vegancraft-DP_v1.8.zip" rp-version="v1.8" rp-github-url="https://github.com/daenvil/vegancraft/releases/download/v1.8/vegancraft-RP_v1.8.zip" %}
         </p>
@@ -310,6 +318,7 @@ The following recipes are experimental and some of them will probably change in 
 - Chorus box (shulker box alternative): a chest surrounded by 4 ender pearls and 4 popped chorus fruits
 - Trial key: polished tuff, lightning rod, and obsidian
 - Ominous trial key: polished tuff, blaze rod, and crying obsidian
+- Ice ball: packed ice
 
 #### Other Loot Table Changes
 

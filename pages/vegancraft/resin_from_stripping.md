@@ -4,7 +4,7 @@ keywords: minecraft, datapack, vegan, veganism, plant-based, pacifist, resin
 tags: [datapack, vegancraft, standalone, simple]
 sidebar: home_sidebar
 toc: true
-last_updated: 07/Oct/2026
+last_updated: 16/Dec/2026
 permalink: resin_from_stripping.html
 published: true
 github: https://github.com/daenvil/vegancraft
@@ -32,7 +32,7 @@ Choose the option compatible with your Minecraft version:
 <div class="tab-content">
     <div role="tabpanel" class="tab-pane active" id="26-3">
         <p>
-            {% include dp_badges.html supports="26.3+" tested="26.3" %}
+            {% include dp_badges.html supports="26.3+" tested="26.3, 26.4" %}
             <br/>
             {% include dp_download.html version="v1.0.4" github-url="https://github.com/daenvil/vegancraft/releases/download/v1.8/resin_from_stripping_v1.0.4.zip" %}
         </p>
