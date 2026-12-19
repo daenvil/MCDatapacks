@@ -8,6 +8,7 @@ last_updated: 03/Jan/2024
 permalink: recyclecraft.html
 published: true
 # pmc-collection: https://www.planetminecraft.com/collection/133777/daenvil-s-recyclecraft-datapacks/
+modrinth: https://modrinth.com/collection/yldf7CMc
 logo: recyclecraft/pack.png
 intro: "Recyclecraft is a collection of datapacks designed to improve the survival experience by repurposing unused items instead of wasting them."
 ---
