@@ -52,7 +52,7 @@ Choose the option compatible with your Minecraft version:
     </div>
     <div role="tabpanel" class="tab-pane" id="1-21-9">
         <p>
-            {% include dp_badges.html supports="1.21.9–26.1.2" tested="1.21.9, 1.21.11" %}
+            {% include dp_badges.html supports="1.21.9–26.1.2" tested="1.21.9, 1.21.11, 26.1.2" %}
             <br/>
             {% include dp_download.html version="v1.0" github-url="https://github.com/daenvil/vegancraft/releases/download/v1.5.1/hot_air_balloons_v1.0.zip" rp-version="v1.5.1" rp-github-url="https://github.com/daenvil/vegancraft/releases/download/v1.5.1/vegancraft-RP_v1.5.1.zip" discontinued=true %}
         </p>
@@ -72,7 +72,7 @@ Choose the option compatible with your Minecraft version:
 - For everything else, it behaves exactly the same as a happy ghast, so you can ride it with the same controls and even attach boats to it (which makes them look more like irl balloons).
 - There are 16 kinds of balloons, one for each wool color, plus an additional sort-of-hidden variant.
 
-{% include image/basic.html src="vegancraft/screenshots/balloons.gif" alt="Hot air balloons in-game" align="center" width="480" %}
+{% include image/basic.html src="vegancraft/screenshots/balloons.png" alt="Hot air balloons in-game" align="center" width="480" %}
 
 ### Vegancraft
 
