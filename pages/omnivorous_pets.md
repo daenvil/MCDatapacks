@@ -19,6 +19,8 @@ index: 9
 gallery: [images/omni_pets/thumbnail.png]
 ---
 
+{% include comments/important.html content="<b>This datapack will no longer be mantained/updated.</b> I decided to discontinue it since Vegancraft already allows taming with vegan items, and Mojang still hasn't added a way of customizing which items can tame a wolf." %}
+
 ## Downloads
 
 Choose the option compatible with your Minecraft version:

@@ -17,7 +17,7 @@ priority: 99
 index: 5
 ---
 
-{% include comments/important.html content="<b>This datapack will no longer be mantained.</b> I decided to discontinue it due to the introduction of the crafter in 1.21, which allows to automate the crafting process, making this datapack obsolete for its intended use case." %}
+{% include comments/important.html content="<b>This datapack will no longer be mantained/updated.</b> I decided to discontinue it due to the introduction of the crafter in 1.21, which allows to automate the crafting process, making this datapack obsolete for its intended use case." %}
 
 PlanetMinecraft user **CaptainNumbat** uploaded <a href='https://www.planetminecraft.com/data-pack/easy-bone-block-crafting-1-21-2-1-21-3/'>an updated version for Minecraft 1.21.2+</a>.
 
