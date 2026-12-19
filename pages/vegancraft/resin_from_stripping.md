@@ -14,7 +14,7 @@ logo: vegancraft/resin_from_stripping/pack.png
 thumbnail: vegancraft/resin_from_stripping/thumbnail.png
 intro: "This datapack adds a chance of getting resin clumps when stripping pale oak logs."
 abstract: "Get resin from stripping pale oak trees. An alternative to attacking the Creaking."
-priority: 2
+priority: 3
 index: 18
 gallery: [images/vegancraft/resin_from_stripping/thumbnail.png, images/vegancraft/resin_from_stripping/example.gif]
 ---
