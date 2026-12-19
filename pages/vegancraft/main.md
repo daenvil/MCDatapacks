@@ -4,7 +4,7 @@ keywords: minecraft, datapack, baking, cooking, food, vegan, veganism, plant-bas
 tags: [datapack, vegancraft, collection, crafting, food, info]
 sidebar: home_sidebar
 toc: true
-last_updated: 16/Dec/2026
+last_updated: 19/Dec/2026
 permalink: vegancraft.html
 published: true
 github: https://github.com/daenvil/vegancraft
@@ -553,18 +553,6 @@ The following list contains how to obtain the music discs that are not obtainabl
 - ***Ward:*** from **ancient city** chests (15%)
 - ***Tears:*** from breaking **pitcher plants** (1%) *(the plant has to break and drop seeds. The disc can't drop if you harvest it with shears/silk touch)*
 - ***Lava Chicken:*** from **wandering traders** (12%) or from getting the ***Hail Seitan*** advancement (crafting 666 seitan steaks).
-
-#### Hot Air Balloons
-
-Craftable hot air balloons, **an alternative to happy ghast riding!**
-
-- Craft a balloon using wool, leather, strings, blaze powder, and a ghast tear.
-- Right-click on the ground with it. A balloon will spawn, which can be ridden by right-clicking on it.
-- When not ridden, it will slowly wander around, so I recommend to attach it somewhere using a leash.
-- If destroyed, the original balloon item will drop.
-- For everything else, it behaves exactly the same as a happy ghast, so you can ride it with the same controls and even attach boats to it (which makes them look more like irl balloons).
-
-{% include comments/tip.html content="There's 16 kinds of balloons, one for each color, plus an additional sort-of-hidden one." %}
 
 ### Inanimate Sulfur Cubes
 

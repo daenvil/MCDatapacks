@@ -65,11 +65,11 @@ Choose the option compatible with your Minecraft version:
 
 ## Features
 
-- Craft a balloon using wool, leather, string, blaze powder, and a ghast tear.
-- Right-click on the ground with the balloon item to spawn a balloon. Ride it by right-clicking on it.
-- When not ridden, it slowly wanders around, so you can attach it somewhere using a leash.
-- If destroyed, the original balloon item drops.
-- A balloon behaves like a happy ghast: use the same riding controls and attach boats to it.
+- Craft a balloon using wool, leather, strings, blaze powder, and a ghast tear.
+- Right-click on the ground with it. A balloon will spawn, which can be ridden by right-clicking on it.
+- When not ridden, it will slowly wander around, so I recommend to attach it somewhere using a leash.
+- If destroyed, the original balloon item will drop.
+- For everything else, it behaves exactly the same as a happy ghast, so you can ride it with the same controls and even attach boats to it (which makes them look more like irl balloons).
 - There are 16 kinds of balloons, one for each wool color, plus an additional sort-of-hidden variant.
 
 {% include image/basic.html src="vegancraft/screenshots/balloons.gif" alt="Hot air balloons in-game" align="center" width="480" %}
